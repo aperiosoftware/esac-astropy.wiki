@@ -1,5 +1,3 @@
-# ESAC Astropy Course Information
-
 ## Requirements and installation
 
 To follow all of the tutorials in this workshop, you will need the following software installed:
