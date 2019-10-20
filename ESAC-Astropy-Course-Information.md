@@ -1,6 +1,8 @@
 ## Requirements and installation
 
-To follow all of the tutorials in this workshop, you will need the following software installed:
+Before we go over the installation instructions, if you don't have time or are not able to install the software on your laptop in time for the workshop, you can use the notebooks online instead by clicking on the following button: <mybinder button here>. In this case, you can just ignore the instructions below!
+
+To run all the notebooks on your laptop, you will need the following software installed:
 
 * Python 3.5 or later
 * Jupyter Notebook
