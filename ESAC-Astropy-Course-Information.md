@@ -9,7 +9,7 @@ To follow all of the tutorials in this workshop, you will need the following sof
 * Numpy
 * Matplotlib
 * SciPy
-* Astropy 3.1 or later
+* Astropy 3.2 or later
 * reproject
 * photutils
 * regions
@@ -22,21 +22,18 @@ If you have never used Python before, we recommend downloading the [Miniconda di
 
 ## If you use conda
 
-If your regular conda environment uses Python 2.7, the first step is to create a new environment for this workshop:
+If you use conda, the easiest way to get set up quickly is to create a new environment with all the required dependencies by running:
 
-    conda create -n py37 python=3.7
+    conda create -n astropy-workshop -f environment.yml
 
-and switch to it:
+Anytime you want to switch to this environment, you can then do:
 
-    conda activate py37
+    conda activate astropy-course
 
-(if this doesn't work, try ``source activate py37``). If you normally use Python 3.5 or above, you can ignore this (although you can still make an environment as above if you want to keep the workshop packages separate).
+(if this doesn't work, try ``source activate py37``). If you want to start using any of the packages in your regular environment after the workshop, see the **After the workshop** section.
 
-Make sure that your Python version is >=3.5:
+## If you use pip
 
-    $ python --version
-    Python 3.7.4
+If you normally use pip to manage your dependencies, provided that you are using Python 3.5 or later you can install all the required dependencies by running:
 
-Then install the above dependencies with:
-
-    conda install -c astropy notebook matplotlib astropy=3.2 reproject=0.5 photutils=0.7 regions=0.4 astroquery=0.3.10 aplpy=2.0 pyvo=1.0
+    pip install -r requirements.txt
